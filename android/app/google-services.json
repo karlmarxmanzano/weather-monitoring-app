@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "619447821954",
+    "firebase_url": "https://weathering-esp32-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "weathering-esp32",
+    "storage_bucket": "weathering-esp32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619447821954:android:edb33311c1fd077d98b69b",
+        "android_client_info": {
+          "package_name": "com.example.weather_monitoring_tool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Ey3VWmUCjinsnvRQBKp-f2dSc9_358I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
